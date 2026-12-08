@@ -4,32 +4,28 @@ using UnityEngine;
 
 public class EnterDoor : MonoBehaviour
 {
-    [SerializeField] AudioClip openingDoorSFX;
-    [SerializeField] AudioClip closingDoorSFX;
-    // Start is called before the first frame update
-    void Start()
+    [SerializeField] AudioClip openingDoorSFX, closingDoorSFX;
+    [SerializeField] internal GameObject vanishDoor;
+
+    private void Start()
     {
         GetComponent<Animator>().SetTrigger("Open");
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
-      
+        vanishDoor.SetActive(true);
     }
 
     private void OnTriggerExit2D(Collider2D collision)
     {
         GetComponent<Animator>().SetTrigger("Close");
+
     }
 
 
-    void playOpeningDoorSFX()
+    void PlayOpeningDoorSFX()
     {
         AudioSource.PlayClipAtPoint(openingDoorSFX, Camera.main.transform.position);
     }
 
-    void playClosingDoorSFX()
+    void PlayClosingDoorSFX()
     {
         AudioSource.PlayClipAtPoint(closingDoorSFX, Camera.main.transform.position);
     }

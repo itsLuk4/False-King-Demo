@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class Menu : MonoBehaviour
 {
+    
     public void LoadFirstLevel()
     {
         SceneManager.LoadScene(1);
@@ -13,5 +14,6 @@ public class Menu : MonoBehaviour
     public void LoadMainMenu()
     {
         SceneManager.LoadScene(0);
+        FindObjectOfType<GameSession>().ResetValues();
     }
 }

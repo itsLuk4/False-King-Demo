@@ -31,6 +31,7 @@ public class GameSession : MonoBehaviour
         {
             DontDestroyOnLoad(gameObject);
         }
+
     }
 
     private void Start()
@@ -73,7 +74,6 @@ public class GameSession : MonoBehaviour
         if (playerLives > 1)
         {
             TakeLife();
-            
         }
         else
         {
@@ -107,6 +107,19 @@ public class GameSession : MonoBehaviour
     {
         FindObjectOfType<Player>().PlayDeath();
         StartCoroutine(waitForLoad());
+        ResetValues();
+    }
+
+    internal void ResetValues()
+    {
+        
+        playerLives = 3;
+        score = 0;
+
+        // ---- updates UI ----
+        livesText.text = playerLives.ToString();
+        scoreText.text = score.ToString();
+        updateHearts();
     }
 
     

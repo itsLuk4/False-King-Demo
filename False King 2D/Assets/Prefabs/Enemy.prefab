@@ -97,11 +97,11 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4637388663016571877}
-  m_BodyType: 1
+  m_BodyType: 0
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
-  m_UseAutoMass: 0
-  m_Mass: 1
+  m_UseAutoMass: 1
+  m_Mass: 0.13669412
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -123,8 +123,8 @@ CapsuleCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.08889532, y: -0.12442684}
-  m_Size: {x: 0.32705593, y: 0.32705593}
+  m_Offset: {x: 0.08889532, y: -0.15252304}
+  m_Size: {x: 0.32705593, y: 0.4881401}
   m_Direction: 0
 --- !u!95 &4637388663016571876
 Animator:

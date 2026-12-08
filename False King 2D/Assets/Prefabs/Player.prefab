@@ -49,7 +49,7 @@ GameObject:
   - component: {fileID: 1742736674}
   m_Layer: 8
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: -5397416234189338067, guid: 0000000000000000d000000000000000, type: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -177,7 +177,7 @@ BoxCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.08137038, y: -0.06910998}
+  m_Offset: {x: 0.08137038, y: -0.063151896}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -188,7 +188,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 0.7648, y: 0.86704814}
+  m_Size: {x: 0.7648, y: 0.855132}
   m_EdgeRadius: 0
 --- !u!114 &885059497
 MonoBehaviour:
@@ -239,9 +239,17 @@ PolygonCollider2D:
   m_Points:
     m_Paths:
     - - {x: -0.1540252, y: -0.3504971}
-      - {x: -0.15402544, y: -0.5023245}
-      - {x: 0.31410825, y: -0.50115913}
-      - {x: 0.3123305, y: -0.35464504}
+      - {x: -0.15799749, y: -0.49107116}
+      - {x: -0.10757542, y: -0.49025536}
+      - {x: -0.10625172, y: -0.4862833}
+      - {x: -0.06153202, y: -0.41561127}
+      - {x: 0.08577442, y: -0.41342735}
+      - {x: 0.21815014, y: -0.41669464}
+      - {x: 0.24229145, y: -0.42977715}
+      - {x: 0.24946785, y: -0.49159718}
+      - {x: 0.29298913, y: -0.4922871}
+      - {x: 0.31549644, y: -0.4543972}
+      - {x: 0.31425026, y: -0.3488858}
 --- !u!82 &1742736674
 AudioSource:
   m_ObjectHideFlags: 0

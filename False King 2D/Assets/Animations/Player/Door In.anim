@@ -88,7 +88,7 @@ AnimationClip:
   m_HasMotionFloatCurves: 0
   m_Events:
   - time: 0.5833333
-    functionName: TurnOffRenderer
+    functionName: LoadNextLevel
     data: 
     objectReferenceParameter: {fileID: 0}
     floatParameter: 0

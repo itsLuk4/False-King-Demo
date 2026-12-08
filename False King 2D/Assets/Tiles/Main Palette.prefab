@@ -1438,7 +1438,7 @@ Tilemap:
   - m_RefCount: 97
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   - m_RefCount: 1
-    m_Data: {r: 0.7517803, g: 0.35726395, b: 0.4381112, a: 1}
+    m_Data: {r: 0.99522185, g: 0.55815554, b: 0.61334234, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
   m_Color: {r: 1, g: 1, b: 1, a: 1}

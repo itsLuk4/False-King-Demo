@@ -5,11 +5,16 @@ using UnityEngine;
 
 public class Enemy : MonoBehaviour
 {
+    [Header("General")]
     [SerializeField] AudioClip enemyDyingSFX;
     [SerializeField] float enemyRunSpeed = 5f;
 
+    [Header("Components")]
     Rigidbody2D enemyRigidBody;
     Animator enemyAnimator;
+
+    [Header("Variables")]
+    bool isDead;
 
     // Start is called before the first frame update
     void Start()
@@ -21,12 +26,13 @@ public class Enemy : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
+        if (isDead) return;
         EnemyMovement();
-
     }
 
     public void Dying()
     {
+        isDead = true;
         //SFX
         enemyAnimator.SetTrigger("Die");
         GetComponent<CapsuleCollider2D>().enabled = false;

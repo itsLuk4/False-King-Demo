@@ -68,9 +68,6 @@ public class Player : MonoBehaviour
             {
                 PlayerHit();
             }
-
-            
-            ExitLevel();
         }
         
     }
@@ -80,16 +77,10 @@ public class Player : MonoBehaviour
         myAnimator.SetTrigger("Door In");
     }
 
-
-    private void ExitLevel()
+    // ---- this is added in Event animation ----
+    public void LoadNextLevel()
     {
-        if (!myBoxCollider2D.IsTouchingLayers(LayerMask.GetMask("Interactable"))) { return; }
-
-        if (CrossPlatformInputManager.GetButtonUp("Vertical"))
-        {
-            myAnimator.SetTrigger("Door In");
-            FindObjectOfType<ExitDoor>().StartLoadingNextLevel();
-        }
+        TurnOffRenderer();
     }
 
     // function to turn of sprite renderer
@@ -212,8 +203,6 @@ public class Player : MonoBehaviour
             myAnimator.SetBool("isJumping", true);
         }
     }
-
-
 
     private void Run()
     {

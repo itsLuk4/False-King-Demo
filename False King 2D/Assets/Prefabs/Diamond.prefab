@@ -147,3 +147,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   diamondPickupSFX: {fileID: 8300000, guid: d41d704a71a47844087cdc1c33a208e0, type: 3}
+  diamondValue: 50
