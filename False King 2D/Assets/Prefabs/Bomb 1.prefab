@@ -123,7 +123,7 @@ MonoBehaviour:
   bombBurningSFX: {fileID: 8300000, guid: 997040df5f76f444d99975a2f045fae6, type: 3}
   bombExplosionSFX: {fileID: 8300000, guid: f08f0e53e2955c944931df9e077e40ad, type: 3}
   radius: 1
-  explosionForce: {x: -600, y: 500}
+  explosionForce: {x: -300, y: 50}
 --- !u!61 &4443581901724366775
 BoxCollider2D:
   m_ObjectHideFlags: 0

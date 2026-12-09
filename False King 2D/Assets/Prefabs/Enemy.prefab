@@ -97,11 +97,11 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4637388663016571877}
-  m_BodyType: 0
+  m_BodyType: 1
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 1
-  m_Mass: 0.13669412
+  m_Mass: 0.1715105
   m_LinearDrag: 0
   m_AngularDrag: 0.05
   m_GravityScale: 1
@@ -123,8 +123,8 @@ CapsuleCollider2D:
   m_IsTrigger: 0
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.08889532, y: -0.15252304}
-  m_Size: {x: 0.32705593, y: 0.4881401}
+  m_Offset: {x: 0.0839777, y: -0.12393761}
+  m_Size: {x: 0.4540217, y: 0.4573145}
   m_Direction: 0
 --- !u!95 &4637388663016571876
 Animator:
@@ -160,7 +160,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   enemyDyingSFX: {fileID: 8300000, guid: 758bb35324f38b84ca1517a2618deed4, type: 3}
-  enemyRunSpeed: 2
+  enemyRunSpeed: 1.25
 --- !u!61 &4637388663016571902
 BoxCollider2D:
   m_ObjectHideFlags: 0

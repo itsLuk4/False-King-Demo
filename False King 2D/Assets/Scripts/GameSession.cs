@@ -10,7 +10,7 @@ public class GameSession : MonoBehaviour
 {
 
     bool isHurting;
-    [SerializeField] int playerLives = 3, score = 0;
+    [SerializeField] internal int playerLives = 3, score = 0;
 
     [SerializeField] Text scoreText, livesText;
 
@@ -55,7 +55,7 @@ public class GameSession : MonoBehaviour
         scoreText.text = score.ToString();
     }
 
-    //function for health calculation
+    // ---- function for health calculation ----
     public void AddToLife()
     {
         playerLives ++;
@@ -67,7 +67,7 @@ public class GameSession : MonoBehaviour
         livesText.text = playerLives.ToString();
     }
 
-    //processing the players death
+    // ---- processing the players death ----
 
     public void ProcessPlayerDeath()
     {
@@ -77,6 +77,7 @@ public class GameSession : MonoBehaviour
         }
         else
         {
+            TakeLife();
             ResetGame();
         }
     }
@@ -107,7 +108,6 @@ public class GameSession : MonoBehaviour
     {
         FindObjectOfType<Player>().PlayDeath();
         StartCoroutine(waitForLoad());
-        ResetValues();
     }
 
     internal void ResetValues()

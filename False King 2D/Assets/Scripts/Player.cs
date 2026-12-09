@@ -10,35 +10,29 @@ public class Player : MonoBehaviour
 
     // its just like public where we change our inspector, but we manipulate the variable with a different script
     // in other words to change our variables i.e. you want to change players speed depending on the platform they are standing
+    [Header("Variables")]
+    float startingGravityScale;
+    bool isHurting;
+    bool isDead;
     [SerializeField] float runSpeed = 10f;
-
     // now for jumping
     [SerializeField] float jumpSpeed = 15f;
-    
     //for climbing
     [SerializeField] float climbingSpeed = 8f;
     //for attack
     [SerializeField] float attackRadius = 3f;
-    //for SFX
-    [SerializeField] AudioClip jumpSFX, attackingSFX, runningSFX, gettingHitSFX,
-        deathSFX;
-    
+
+    [Header("SFX")]
+    [SerializeField] AudioClip jumpSFX, attackingSFX, runningSFX, gettingHitSFX,deathSFX;
     [SerializeField] Vector2 hitKick = new Vector2(10f, 10f);
     [SerializeField] Transform hurtBox;
 
-    // references
+    [Header("References")]
     Rigidbody2D myRigidBody2D;
     Animator myAnimator;
     BoxCollider2D myBoxCollider2D;
     PolygonCollider2D myPlayersFeet;
     AudioSource myAudioSource;
-    
-   
-
-    float startingGravityScale;
-    bool isHurting;
-
-    // Start is called before the first frame update
     void Start()
     {
         myRigidBody2D = GetComponent<Rigidbody2D>();
@@ -51,11 +45,11 @@ public class Player : MonoBehaviour
 
         myAnimator.SetTrigger("Door Out");
     }
-
-    // Update is called once per frame
     void Update()
     {
-        //if players gets hurt he cant do anything
+        if (isDead) return;
+
+        // ---- if player gets hurt he cant do anything ----
         if (!isHurting)
         {
             Run();
@@ -68,8 +62,7 @@ public class Player : MonoBehaviour
             {
                 PlayerHit();
             }
-        }
-        
+        }  
     }
 
     public void doorIn()
@@ -83,7 +76,7 @@ public class Player : MonoBehaviour
         TurnOffRenderer();
     }
 
-    // function to turn of sprite renderer
+    // ---- function to turn of sprite renderer ---
     public void TurnOffRenderer()
     {
         GetComponent<SpriteRenderer>().enabled = false;
@@ -125,6 +118,7 @@ public class Player : MonoBehaviour
 
     public void PlayDeath()
     {
+        isDead = true;
         myAnimator.SetTrigger("isDead");
 
         //SFX
@@ -136,7 +130,8 @@ public class Player : MonoBehaviour
 
     }
 
-    // we made a Coroutine that waits for two seconds and turns the method 'isHurting' false    
+    // ---- made a Coroutine that waits for two
+    // seconds and turns the method 'isHurting' false ----
     IEnumerator StopHurting()
     {
         yield return new WaitForSeconds(1f);
@@ -165,12 +160,6 @@ public class Player : MonoBehaviour
             myAnimator.SetBool("Climbing", false);
             myRigidBody2D.gravityScale = startingGravityScale;
         }
-        /*
-            myAnimator.SetBool("Climbing", true);
-        }
-        else
-            myAnimator.SetBool("Climbing", false);
-        */
     }
 
     private void Jump()
@@ -224,7 +213,7 @@ public class Player : MonoBehaviour
 
     }
 
-    //creating SFX for moving player
+    // --- SFX for moving player ---
     void stepsSFX()
     {
         bool playerMovingHorizontally = Mathf.Abs(myRigidBody2D.velocity.x) > Mathf.Epsilon;
@@ -242,7 +231,7 @@ public class Player : MonoBehaviour
         }
     }
 
-    // I used mathf.Abs/mathf.Sign the different is what it returns
+    // ---- used mathf.Abs/mathf.Sign for fliping sprite when traversing through world ----
     private void flipSprite()
     {
         bool runningHorizontally = Mathf.Abs(myRigidBody2D.velocity.x) > Mathf.Epsilon;

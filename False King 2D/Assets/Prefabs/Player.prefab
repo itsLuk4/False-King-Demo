@@ -43,9 +43,9 @@ GameObject:
   - component: {fileID: 7895251626933565396}
   - component: {fileID: 7895251626933565397}
   - component: {fileID: 3075094953943523266}
+  - component: {fileID: 885059498}
   - component: {fileID: 885059496}
   - component: {fileID: 885059497}
-  - component: {fileID: 885059498}
   - component: {fileID: 1742736674}
   m_Layer: 8
   m_Name: Player
@@ -164,55 +164,6 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 1
   m_Constraints: 4
---- !u!61 &885059496
-BoxCollider2D:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7895251626933565398}
-  m_Enabled: 1
-  m_Density: 1
-  m_Material: {fileID: 6200000, guid: 249027396a373a84c924109b657b3b6d, type: 2}
-  m_IsTrigger: 0
-  m_UsedByEffector: 0
-  m_UsedByComposite: 0
-  m_Offset: {x: 0.08137038, y: -0.063151896}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.9333333, y: 1.9333333}
-    newSize: {x: 1.8125, y: 1.8125}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  serializedVersion: 2
-  m_Size: {x: 0.7648, y: 0.855132}
-  m_EdgeRadius: 0
---- !u!114 &885059497
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7895251626933565398}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 56afa26e0cc361245b106985e40d4c72, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  runSpeed: 5
-  jumpSpeed: 15
-  climbingSpeed: 4
-  attackRadius: 0.95
-  jumpSFX: {fileID: 8300000, guid: 1a75e521332a8d44285da155a8f0eabb, type: 3}
-  attackingSFX: {fileID: 8300000, guid: 373dab8a3cdc53149a842c131a300888, type: 3}
-  runningSFX: {fileID: 8300000, guid: a15345a0798df824db63eb5f9fd80fd4, type: 3}
-  gettingHitSFX: {fileID: 8300000, guid: 62523cb01d89b8541a6f86bb8299e9f1, type: 3}
-  deathSFX: {fileID: 8300000, guid: b373797bf1941cd469931ebb88a13aa1, type: 3}
-  hitKick: {x: 2, y: 10}
-  hurtBox: {fileID: 3577764709004535380}
 --- !u!60 &885059498
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -238,18 +189,64 @@ PolygonCollider2D:
   m_AutoTiling: 0
   m_Points:
     m_Paths:
-    - - {x: -0.1540252, y: -0.3504971}
-      - {x: -0.15799749, y: -0.49107116}
-      - {x: -0.10757542, y: -0.49025536}
-      - {x: -0.10625172, y: -0.4862833}
-      - {x: -0.06153202, y: -0.41561127}
-      - {x: 0.08577442, y: -0.41342735}
-      - {x: 0.21815014, y: -0.41669464}
-      - {x: 0.24229145, y: -0.42977715}
-      - {x: 0.24946785, y: -0.49159718}
-      - {x: 0.29298913, y: -0.4922871}
-      - {x: 0.31549644, y: -0.4543972}
-      - {x: 0.31425026, y: -0.3488858}
+    - - {x: -0.24209273, y: -0.33549222}
+      - {x: -0.16619074, y: -0.49352953}
+      - {x: -0.110413074, y: -0.49526304}
+      - {x: -0.047106028, y: -0.40854046}
+      - {x: 0.22323394, y: -0.41295686}
+      - {x: 0.23695326, y: -0.4969385}
+      - {x: 0.3073492, y: -0.49495575}
+      - {x: 0.31874275, y: -0.44287777}
+      - {x: 0.40480042, y: -0.33511734}
+--- !u!61 &885059496
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7895251626933565398}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 6200000, guid: 249027396a373a84c924109b657b3b6d, type: 2}
+  m_IsTrigger: 0
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0.08441007, y: -0.10645494}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.5, y: 0.5}
+    oldSize: {x: 1.9333333, y: 1.9333333}
+    newSize: {x: 1.8125, y: 1.8125}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  serializedVersion: 2
+  m_Size: {x: 0.6693332, y: 0.45795834}
+  m_EdgeRadius: 0
+--- !u!114 &885059497
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7895251626933565398}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 56afa26e0cc361245b106985e40d4c72, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  runSpeed: 5
+  jumpSpeed: 15
+  climbingSpeed: 4
+  attackRadius: 0.95
+  jumpSFX: {fileID: 8300000, guid: 1a75e521332a8d44285da155a8f0eabb, type: 3}
+  attackingSFX: {fileID: 8300000, guid: 373dab8a3cdc53149a842c131a300888, type: 3}
+  runningSFX: {fileID: 8300000, guid: a15345a0798df824db63eb5f9fd80fd4, type: 3}
+  gettingHitSFX: {fileID: 8300000, guid: 62523cb01d89b8541a6f86bb8299e9f1, type: 3}
+  deathSFX: {fileID: 8300000, guid: b373797bf1941cd469931ebb88a13aa1, type: 3}
+  hitKick: {x: 2, y: 10}
+  hurtBox: {fileID: 3577764709004535380}
 --- !u!82 &1742736674
 AudioSource:
   m_ObjectHideFlags: 0
